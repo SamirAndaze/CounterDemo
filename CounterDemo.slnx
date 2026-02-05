@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="EasyTest" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore.txt" />
+  </Folder>
+  <Project Path="CounterDemo/CounterDemo.Blazor.Server/CounterDemo.Blazor.Server.csproj" />
+  <Project Path="CounterDemo/CounterDemo.Module/CounterDemo.Module.csproj" />
+</Solution>
