@@ -1,4 +1,5 @@
-﻿using DevExpress.ExpressApp.DC;
+﻿using DevExpress.ExpressApp.ConditionalAppearance;
+using DevExpress.ExpressApp.DC;
 using DevExpress.Persistent.Base;
 using DevExpress.Persistent.BaseImpl.EF;
 using DevExpress.Persistent.Validation;
@@ -11,8 +12,8 @@ using System.Threading.Tasks;
 
 namespace CounterDemo.Module.BusinessObjects
 {
-    [RuleCriteria("EndDate >= StartDate",
-    CustomMessageTemplate = "Start Date must be less than End Date")]
+    [Appearance("InProgress", TargetItems = "Subject;AssignedTo",
+   Criteria = "Status = 1", BackColor = "LemonChiffon")]
     public class ProjectTask : BaseObject
     {
         [FieldSize(255)]
